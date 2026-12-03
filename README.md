@@ -42,6 +42,6 @@ Abre `Streaming_WAF (1).ipynb` en Jupyter o en Google Colab y ejecuta la celda. 
 
 ## 👩‍💻 Autora
 
-**Elena Hermoso Silva**: [LinkedIn](https://www.linkedin.com/in/elena-hermoso-silva-252bab366/) · [GitHub](https://github.com/elenahermososilva-cyber)
+**Elena Hermoso Silva**: [LinkedIn](https://www.linkedin.com/in/elenahermososilva/) · [GitHub](https://github.com/elenahermososilva-cyber)
 
 Actividad del Máster de FP en Inteligencia Artificial y Big Data (CPIFP Alan Turing, Málaga).
